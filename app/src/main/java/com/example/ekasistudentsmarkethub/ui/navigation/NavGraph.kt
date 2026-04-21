@@ -42,6 +42,9 @@ fun NavGraph(
         composable(Screen.RentATool.route) {
             RentAToolScreen(navController)
         }
+        composable(Screen.FreelanceHub.route) {
+            FreelanceHubScreen(navController)
+        }
         composable(Screen.Accommodation.route) {
             AccommodationScreen(navController)
         }
