@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598455850130",
+    "project_id": "ekasi-students-market",
+    "storage_bucket": "ekasi-students-market.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598455850130:android:3c1fe96374a81583bb424b",
+        "android_client_info": {
+          "package_name": "com.example.ekasistudentsmarkethub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkx0MV8SLVZbIYAIcpTnI0RoSP3Fl4Blo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
